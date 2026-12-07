@@ -614,6 +614,7 @@ QUANTAXIS得以实现离不开以下优秀的开源项目:
 - **消息队列**: RabbitMQ (pika)
 - **Rust生态**: PyO3, Polars, Arrow
 - **金融数据**: tushare, pytdx
+- [Vatcomply EU ECB FX MCP Server](https://mcpstamp.com/free-servers/vatcomply-eu-ecb-fx-mcp/) 免费免密钥的欧洲央行汇率与外汇历史数据接口
 
 ### 特别鸣谢
 
