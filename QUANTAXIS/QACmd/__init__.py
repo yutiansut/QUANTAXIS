@@ -726,7 +726,7 @@ class CLI(cmd.Cmd):
 def sourcecpy(src, des):
     src = os.path.normpath(src)
     des = os.path.normpath(des)
-    if not os.path.exists(src) or not os.path.exists(src):
+    if not os.path.exists(src) or not os.path.exists(des):
         print("folder is not exist")
         sys.exit(1)
     # 获得原始目录中所有的文件，并拼接每个文件的绝对路径
@@ -739,8 +739,8 @@ def sourcecpy(src, des):
             # 若是目录
         if os.path.isdir(source):
             p, src_name = os.path.split(source)
-            des = os.path.join(des, src_name)
-            shutil.copytree(source, des)  # 第一个参数是目录，第二个参数也是目录
+            target_des = os.path.join(des, src_name)
+            shutil.copytree(source, target_des)  # 第一个参数是目录，第二个参数也是目录
 
 
 # 创建CLI实例并运行
