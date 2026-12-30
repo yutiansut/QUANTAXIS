@@ -205,10 +205,10 @@ def ADX_MA(data, period=14, smooth=14, limit=18):
         The OHLC Kline.
     period : int or None, optional
         DI 统计周期 默认值为 14
-        DI Length period. Default value is 10. 
+        DI Length period. Default value is 14.
     smooth : int or None, optional
         ADX 平滑周期 默认值为 14
-        ADX smoothing length period. Default value is 10.
+        ADX smoothing length period. Default value is 14.
     limit : int or None, optional
         ADX 限制阈值 默认值为 18
         ADX MA Active limit threshold. Default value is 18.
@@ -356,8 +356,8 @@ def Volume_HMA(klines, period=5):
         传入 OHLC Kline 序列。
         The OHLC Kline.
     period : int or None, optional
-        DI 统计周期 默认值为 10
-        DI Length period. Default value is 10. 
+        成交量加权均线周期，默认值为 5。
+        Volume-weighted moving average period. Default value is 5.
 
     Returns
     -------
