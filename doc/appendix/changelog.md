@@ -8,6 +8,10 @@
 
 ---
 
+## 未发布
+
+- 修正 `ADX_MA` 和 `Volume_HMA` 文档中的默认周期，指标计算逻辑不变。
+
 ## 📝 版本发布规范
 
 QUANTAXIS遵循语义化版本控制（Semantic Versioning）：
